@@ -1,10 +1,6 @@
 <p align="center">
   <a href="https://graphlab.ai">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/graphlab-ai/.github/main/assets/header-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/graphlab-ai/.github/main/assets/header-light.svg" />
-      <img alt="GraphLab — Autonomous AI agents in Slack, 100% inside your own cloud" src="https://raw.githubusercontent.com/graphlab-ai/.github/main/assets/header-light.svg" width="100%" />
-    </picture>
+    <img alt="GraphLab — Zero-Trust Autonomous AI Agents in Slack, 100% Inside Your Own Cloud" src="https://raw.githubusercontent.com/graphlab-ai/.github/main/assets/header-light.svg?v=2" width="100%" />
   </a>
 </p>
 
@@ -23,11 +19,7 @@
 ### Zero-Trust Architecture
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/graphlab-ai/.github/main/assets/architecture-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/graphlab-ai/.github/main/assets/architecture-light.svg" />
-    <img alt="GraphLab Zero-Trust Two-Namespace Kubernetes Architecture" src="https://raw.githubusercontent.com/graphlab-ai/.github/main/assets/architecture-light.svg" width="100%" />
-  </picture>
+  <img alt="GraphLab Zero-Trust Two-Namespace Kubernetes Architecture" src="https://raw.githubusercontent.com/graphlab-ai/.github/main/assets/architecture-light.svg?v=2" width="100%" />
 </p>
 
 Every deployment splits workloads across two Kubernetes namespaces enforcing Pod Security `restricted` and default-deny `NetworkPolicy`:
